@@ -1,0 +1,16 @@
+a:link{
+    color: rgb(104, 121, 127);
+}
+
+a:visited{
+    color: pink;
+    
+}
+
+a:active{
+    color: green;
+}
+
+a:hover{
+    color:blue;
+}
